@@ -153,7 +153,7 @@ In every case, Steam can restore the game's own library: open the game's **Prope
 in which no mod stored extension data is saved in exactly the game's own format. A world in
 which one did is saved in a newer format version that the game's own library is not built to
 read, so keep the framework enabled for those saves. The replacement library's
-[save format](https://github.com/Salacious-Oni-Dev/oni-sim-replacement/blob/v0.1.0-alpha.2/docs/SAVE-FORMAT.md)
+[save format](https://github.com/Salacious-Oni-Dev/oni-sim-replacement/blob/v0.1.0-beta.1/docs/SAVE-FORMAT.md)
 lists the versions.
 
 ## After a game update

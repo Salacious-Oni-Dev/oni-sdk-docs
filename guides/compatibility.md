@@ -39,6 +39,7 @@ level it needs.
 | 0.1.0-alpha.1 | 0.1 | 744825 | `v0.1.0-alpha.1` |
 | 0.1.0-alpha.1.1 (a fix to the simulation library only) | 0.1 | 744825 | `v0.1.0-alpha.1.1` |
 | 0.1.0-alpha.2 | 0.2 | 744825 | `v0.1.0-alpha.2` |
+| 0.1.0-beta.1 | 0.3 | 764025 (U60), Spaced Out | `v0.1.0-beta.1` |
 
 ## Game updates
 

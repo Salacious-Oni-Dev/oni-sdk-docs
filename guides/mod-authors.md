@@ -77,7 +77,7 @@ to degrade or stop stays with your mod. It also checks that only one copy of the
 loaded and names every copy's path if not.
 
 A mod that uses only the library checks the library's version instead, the same way:
-`OniFramework.LibraryVersion.Require(1, 3, "MyMod")`. Library 1.3 is the version in this release.
+`OniFramework.LibraryVersion.Require(1, 4, "MyMod")`. Library 1.4 is the version in this release.
 
 A mod that registers its own per-cell properties or element attributes uses the overload that
 also returns an `ExtOwner`, the token that names everything the mod registers:
@@ -103,14 +103,14 @@ if (!SimVersion.IsCustom)
 
 | to | read |
 |---|---|
-| see how a frame is ordered, and which extension messages exist | [Extension points](https://github.com/Salacious-Oni-Dev/oni-sim-replacement/blob/v0.1.0-alpha.2/docs/EXTENSION-POINTS.md) |
-| store your own data per cell or per element, and have it saved | [Extension registries](https://github.com/Salacious-Oni-Dev/oni-sim-replacement/blob/v0.1.0-alpha.2/docs/EXT-REGISTRY.md) |
-| hold several gases in one cell | [Gas mixtures](https://github.com/Salacious-Oni-Dev/oni-sim-replacement/blob/v0.1.0-alpha.2/docs/GAS-MIXTURES.md) |
-| know what the game reads from the simulation each frame, and what a mod may change | [Projection](https://github.com/Salacious-Oni-Dev/oni-sim-replacement/blob/v0.1.0-alpha.2/docs/PROJECTION.md) |
-| check that your mod conserves mass and energy | [Conservation ledgers](https://github.com/Salacious-Oni-Dev/oni-sim-replacement/blob/v0.1.0-alpha.2/docs/LEDGERS.md) |
-| know what a save holds and what a load restores | [Save format](https://github.com/Salacious-Oni-Dev/oni-sim-replacement/blob/v0.1.0-alpha.2/docs/SAVE-FORMAT.md) |
-| call any of the above from C# | the [framework's README](https://github.com/Salacious-Oni-Dev/oni-framework-api/blob/v0.1.0-alpha.2/README.md) and the XML documentation on each public type |
-| see a complete mod built on the API | [oni-flagship-mods](https://github.com/Salacious-Oni-Dev/oni-flagship-mods/tree/v0.1.0-alpha.2) |
+| see how a frame is ordered, and which extension messages exist | [Extension points](https://github.com/Salacious-Oni-Dev/oni-sim-replacement/blob/v0.1.0-beta.1/docs/EXTENSION-POINTS.md) |
+| store your own data per cell or per element, and have it saved | [Extension registries](https://github.com/Salacious-Oni-Dev/oni-sim-replacement/blob/v0.1.0-beta.1/docs/EXT-REGISTRY.md) |
+| hold several gases in one cell | [Gas mixtures](https://github.com/Salacious-Oni-Dev/oni-sim-replacement/blob/v0.1.0-beta.1/docs/GAS-MIXTURES.md) |
+| know what the game reads from the simulation each frame, and what a mod may change | [Projection](https://github.com/Salacious-Oni-Dev/oni-sim-replacement/blob/v0.1.0-beta.1/docs/PROJECTION.md) |
+| check that your mod conserves mass and energy | [Conservation ledgers](https://github.com/Salacious-Oni-Dev/oni-sim-replacement/blob/v0.1.0-beta.1/docs/LEDGERS.md) |
+| know what a save holds and what a load restores | [Save format](https://github.com/Salacious-Oni-Dev/oni-sim-replacement/blob/v0.1.0-beta.1/docs/SAVE-FORMAT.md) |
+| call any of the above from C# | the [framework's README](https://github.com/Salacious-Oni-Dev/oni-framework-api/blob/v0.1.0-beta.1/README.md) and the XML documentation on each public type |
+| see a complete mod built on the API | [oni-flagship-mods](https://github.com/Salacious-Oni-Dev/oni-flagship-mods/tree/v0.1.0-beta.1) |
 
 The framework's API is the supported surface. The library's C ABI (`abi/sim_ext_api.h` in
 oni-sim-replacement) is documented for completeness and for tools, but a mod that calls it

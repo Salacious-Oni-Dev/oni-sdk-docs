@@ -9,22 +9,34 @@ starts.
 Each component documents itself in its own repository, versioned with its code. The guides here
 cover what no single component can, and link into those references rather than copying them.
 
-**Status: alpha.** Interfaces can still change between releases.
+**Status: beta.** Interfaces can still change between releases.
 
 **Windows only.** The simulation library is a Windows DLL, so the SDK needs the game's Windows
 version.
 
-## Alpha 2 (current release)
+## Beta 1 (current release)
 
-Alpha 2 (`0.1.0-alpha.2`) adds liquid depth pressure, several diseases per cell, an odour field,
-smoke, fire and the buildings that use it, and rooms whose air condenses and exchanges heat. The
-flagship mods gain the Active Vent, the Steam Room, the Campfire, the Fire Sprinkler and more, and a
-new mod, Mod 5, brings Stationeers' IC10 programmable chips into the game. No Alpha 1 interface is
-removed or changed.
+**Kanim2 and Kanim Studio.** [Kanim Studio](https://github.com/Salacious-Oni-Dev/oni-livedev) ships inside the
+OniLiveDev host mod for creating and editing animations and exporting buildings to their own mods.
+[Kanim2](https://github.com/Salacious-Oni-Dev/oni-framework-api) represents kanims as YAML or JSON plus PNGs,
+with conversion to and from game kanims that preserves their bytes on a round trip.
+The framework's `OniFramework.Studio` runtime lets exported studio buildings run without the studio.
+
+Beta 1 (`0.1.0-beta.1`) targets U60, build 764025, Spaced Out. It adds Mars and its landing
+(Mod 3 Dynamic Planet), rocket barter (Mod 4 Planetary Logistics), walkable lander decks
+(Mod 6 Rocket Interiors), Real Water and Backwards Physics. The framework adds chemistry,
+planetary environments and logistics APIs. LiveDev has its first public release for mod authors.
 
 [Changelog](CHANGELOG.md) ·
-[Release notes](https://github.com/Salacious-Oni-Dev/oni-sdk-docs/releases/tag/v0.1.0-alpha.2) ·
-[What is in Alpha 2, and its known limitations](NEXT-ALPHA.md#alpha-2)
+[Release notes](https://github.com/Salacious-Oni-Dev/oni-sdk-docs/releases/tag/v0.1.0-beta.1) ·
+[What is in Beta 1, and its known limitations](NEXT-ALPHA.md#beta-1)
+
+## Alpha 2
+
+Alpha 2 (`0.1.0-alpha.2`) is an earlier SDK release. See the changelog for repository history.
+
+[Changelog](CHANGELOG.md) ·
+[Release notes](https://github.com/Salacious-Oni-Dev/oni-sdk-docs/releases/tag/v0.1.0-alpha.2)
 
 ## The SDK
 
@@ -35,6 +47,7 @@ removed or changed.
 | [oni-flagship-mods](https://github.com/Salacious-Oni-Dev/oni-flagship-mods) | gameplay mods built only on that API, as working examples | MIT, except Mod 5's IC10 interpreter (see its NOTICE) |
 | [oni-sim-visualizer](https://github.com/Salacious-Oni-Dev/oni-sim-visualizer) | a standalone viewer for the simulation's state, from a recording or a running game | MPL-2.0 |
 | [oni-dev-environment](https://github.com/Salacious-Oni-Dev/oni-dev-environment) | a debuggable development copy of the game, with its own data and Klei's debug tools working again | MIT |
+| [oni-livedev](https://github.com/Salacious-Oni-Dev/oni-livedev) | hot reload for mod code: edit, save, and the change runs in the open game | MIT |
 | [oni-sim-vanilla](https://github.com/Salacious-Oni-Dev/oni-sim-vanilla) | a plain `SimDLL.dll` that behaves like the game's own, with no extensions and every part documented; frozen, and not used by the SDK | MPL-2.0 |
 
 Mods built on the SDK need one of two framework mods, both in the
@@ -51,6 +64,8 @@ game's own `SimDLL.dll`.
 | [Installing and removing](guides/installing.md) | the file that is replaced, how to check it, and how to get back to the unmodified game |
 | [Compatibility](guides/compatibility.md) | how releases are numbered, which game build each release supports, and what a game update means |
 | [Writing a mod](guides/mod-authors.md) | referencing the framework, declaring the API level you need, and where each reference lives |
+| [kanim2](guides/kanim2.md) | the text animation format: writing files, loading them from a mod, params and bindings, sim-timed anims and frame events |
+| [Kanim Studio](guides/kanim-studio.md) | the in-game animation and building editor: opening it, animating, exporting to a mod, and the runtime an exported building uses |
 | [Visualizing the simulation](guides/simviz.md) | recording a corpus from your own game, and attaching the visualizer to a running game |
 
 ## Project Navigator
@@ -75,12 +90,9 @@ The details are in [How a candidate is checked before it ships](NEXT-ALPHA.md#ho
 Releases follow a regular cadence, currently a trial of about ten days. Each release ships what
 has passed its checks by its cut-off; anything late moves to the next one.
 
-- **Alpha 2:** shipped, see [above](#alpha-2-current-release).
-- **Preview:** built in development, not in this release: a first trade route between planets, a
-  chlor-alkali cell, an in-game element reference, and art that
-  reloads into a running game. Videos are attached to the release. See [Preview](NEXT-ALPHA.md#preview).
-- **Further out:** the rest of the five-mod plan: Dynamic Planet (Mars) and Planetary Logistics,
-  and what comes next for Automation (Mod 5, first released in Alpha 2). See [Further out](NEXT-ALPHA.md#further-out).
+- **Beta 1:** current release, see [above](#beta-1-current-release).
+- **Alpha 2:** shipped; see [Alpha 2](NEXT-ALPHA.md#alpha-2).
+- **Further out:** see [Further out](NEXT-ALPHA.md#further-out).
 
 Have an idea? Open an [idea request](NEXT-ALPHA.md#suggesting-an-idea). Make building art? See
 [Art wanted](ART-WANTED.md).

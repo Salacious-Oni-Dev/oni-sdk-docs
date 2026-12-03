@@ -3,11 +3,23 @@
 Notable changes to this repository, newest first. All SDK repositories share one version
 number per release; see [Compatibility](https://github.com/Salacious-Oni-Dev/oni-sdk-docs/blob/main/guides/compatibility.md).
 
-## Unreleased
+## 0.1.0-beta.1
+
+Targets U60, build 764025, Spaced Out.
+
+- The README and What comes next now describe Beta 1, its new mods and LiveDev, with known
+  limitations and Alpha 2 retained as an earlier release.
+- Compatibility adds Beta 1 and its game target. Installation and mod-author references link
+  to the Beta 1 documentation.
 
 - New: the [Project Navigator](https://salacious-oni-dev.github.io/oni-sdk-docs/navigator/navigator.html)
   (`navigator/`), a page listing every simulation system the game has and the SDK adds, the
   machines whose fixed recipes hide physics, and which elements exist. The README links it.
+- New guides: [kanim2](guides/kanim2.md), the text animation format (writing files, loading
+  them from a mod, params and bindings, sim-timed anims, frame events), and
+  [Kanim Studio](guides/kanim-studio.md), the in-game animation and building editor (opening
+  it, animating, exporting to a mod, and the runtime an exported building uses).
+- Writing a mod names library 1.4 as the version in this release.
 
 ## 0.1.0-alpha.2 (2026-10-12)
 

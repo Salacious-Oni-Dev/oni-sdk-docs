@@ -2,40 +2,48 @@
 
 *Oxygen Not Included: now with actual reasons for the oxygen to be not included.*
 
-This page says what Alpha 2 of the Oxygen Not Included simulation SDK is, what it does not do yet,
-what is being built for later releases, and how releases work. Everything below the Alpha 2
-sections is a plan, not a promise: scope moves to fit the release date, and anything not ready
-waits for the following release.
+This page lists Beta 1's contents and limits, earlier releases, and work for later releases.
+Future work can change scope between releases.
 
-## Alpha 3 (in development)
+## Beta 1
 
-Alpha 3 is the next release. What it carries is decided at its cut-off (see
-[How releases work](#how-releases-work)); everything in this section is a plan, not a promise, and
-anything not ready moves to a later release.
+Beta 1 (`0.1.0-beta.1`) targets U60, build 764025, Spaced Out. Interfaces can still
+change between releases.
 
-**Built, in the preview videos** (see [Preview](#preview)); candidates, not commitments:
+| repository | in Beta 1 |
+|---|---|
+| [oni-sim-replacement](https://github.com/Salacious-Oni-Dev/oni-sim-replacement) | chemistry and lockstep interfaces, expanded liquid pressure and gas-pressure coupling, and reversed-physics tunables |
+| [oni-framework-api](https://github.com/Salacious-Oni-Dev/oni-framework-api) | API level 0.3: chemistry, planetary environments and sun paths, planetary logistics, duplicant needs and the in-game Project Navigator |
+| [oni-flagship-mods](https://github.com/Salacious-Oni-Dev/oni-flagship-mods) | Mod 3 Dynamic Planet: Mars and its landing; Mod 4 Planetary Logistics: rocket barter at the Supply Depot; Mod 6 Rocket Interiors: walkable lander decks; Real Water; Backwards Physics |
+| [oni-livedev](https://github.com/Salacious-Oni-Dev/oni-livedev) | first public release: watch, build and hot reload mod code in a development copy |
+| [oni-dev-environment](https://github.com/Salacious-Oni-Dev/oni-dev-environment) | profiler support for build 764025, intro audio cleanup and LiveDev setup |
+| [oni-sim-vanilla](https://github.com/Salacious-Oni-Dev/oni-sim-vanilla) | unchanged; its documented comparison target remains build 744825 |
+| [oni-sdk-docs](https://github.com/Salacious-Oni-Dev/oni-sdk-docs) | Beta 1 contents, limitations and compatibility guidance, and the Project Navigator page |
 
-- Planetary Logistics (Mod 4): a first trade route between planets.
-- A chlor-alkali cell, the first of the chemistry work.
-- Navigator, an in-game reference for the elements and substances.
-- Building art that reloads into a running game, planned for its own repository, `oni-livedev`;
-  a first step towards an in-game kanim editor (see [Preview](#preview)).
+Each repository's `CHANGELOG.md` lists its changes.
 
-**In development:**
+### Known limitations
 
-- Multiplayer: lockstep co-op, with prediction and rollback.
-- Performance: more of the game's own per-frame code, continuing the performance mod released
-  alongside Alpha 2.
-
-**Scoped, not started:**
-
-- The part of the API that runs on the game's own simulation, `OniFramework.Library`, moves to its
-  own repository.
-- An audit of every place the simulation library empties or rewrites a cell, following the dig fix
-  in Alpha 1.1.
-- Two further simulation speed changes (see [What is being worked on](#what-is-being-worked-on)).
+- Mars requires a new game. The landing and first cycles are ready to play; stages after the
+  first hab remain unbalanced and in development. Some prompts still assume a Printing Pod.
+- Planetary Logistics has one partner, the Supply Depot. Prices and stock are not balanced
+  against a full game. Only colony-built rockets trade; the lander needs repair before flight.
+- Rocket Interiors supplies a fixed layout for Mod 3's Mars lander. Other craft retain their
+  stock interiors; arbitrary third-party modules do not gain decks. Hatches need clear routes
+  and suitable pressure conditions.
+- Real Water needs a continuous liquid column for siphons. Walls can still break under pressure.
+  Mod 1 controls the same hydrostatics setting; the last setting applies.
+- Backwards Physics leaves duplicants, critters and debris falling down, and building support
+  unchanged. Building, pipe and debris heat exchange retains its normal direction. Elements
+  with only one phase transition do not change phase under reversal; gas mixtures retain their
+  own condensation rules. Inverted gravity suspends hydrostatics, including Real Water.
+- LiveDev is a development-only prototype. Changes to pinned component types, state machines,
+  prefabs and registration need a restart; loaded assemblies remain in memory until restart.
+- The frozen vanilla library has not been retargeted to U60.
 
 ## Alpha 2
+
+Earlier release, shipped as `0.1.0-alpha.2`.
 
 Alpha 2 adds to everything in Alpha 1; no Alpha 1 interface is removed or changed.
 
